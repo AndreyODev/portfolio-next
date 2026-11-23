@@ -1,0 +1,12 @@
+{
+ "slug": "caderno-react",
+ "caderno": true,
+ "nome": "React",
+ "data": "2026-01",
+ "texto": "componentes, props, estado e useEffect",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/react",
+  "nome": "react",
+  "privado": false
+ }
+}

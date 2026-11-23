@@ -1,0 +1,8 @@
+{
+ "origem": "Captura real da Etapa 3: o repositório foi executado nesta máquina e a tela capturada no Chromium headless.",
+ "repositorio": "https://github.com/AndreyODev/prospeccao-lead",
+ "commit": "5da12f2",
+ "arquivo_original": "pesquisa/acervo/capturas/prospeccao-lead/09-configuracoes-1440.png",
+ "como_rodou": "Express servindo front e API na mesma origem, com o PostgreSQL 17 temporário; login com usuário de teste local; capturado no Chromium headless.",
+ "data": "2026-11-20"
+}

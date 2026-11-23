@@ -1,0 +1,12 @@
+{
+ "slug": "caderno-javascript",
+ "caderno": true,
+ "nome": "JavaScript",
+ "data": "2025-12",
+ "texto": "DOM, eventos, funções e orientação a objetos",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/javascript",
+  "nome": "javascript",
+  "privado": false
+ }
+}

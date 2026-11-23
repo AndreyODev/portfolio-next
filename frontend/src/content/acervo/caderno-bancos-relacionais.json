@@ -1,0 +1,12 @@
+{
+ "slug": "caderno-bancos-relacionais",
+ "caderno": true,
+ "nome": "Bancos relacionais",
+ "data": "2025-12",
+ "texto": "SQL das aulas e provas, com um app Tkinter ligado ao PostgreSQL",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/relational-database-studies",
+  "nome": "relational-database-studies",
+  "privado": false
+ }
+}

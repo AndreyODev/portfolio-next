@@ -1,0 +1,110 @@
+{
+ "slug": "ipitanga-justifica",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/ipitanga-justifica",
+  "nome": "ipitanga-justifica",
+  "privado": true
+ },
+ "linguagens": [
+  [
+   "TypeScript",
+   979151
+  ],
+  [
+   "JavaScript",
+   51401
+  ],
+  [
+   "PLpgSQL",
+   14453
+  ],
+  [
+   "Python",
+   10429
+  ],
+  [
+   "CSS",
+   2941
+  ],
+  [
+   "HTML",
+   1326
+  ]
+ ],
+ "commits": 17,
+ "nome": "Ipitanga Justifica",
+ "tipo": "aplicacao",
+ "formato": "media",
+ "data": "2026-06",
+ "resumo": "Plataforma que automatiza justificativas escolares, com acesso para secretaria, professores e orientação.",
+ "contexto": [],
+ "selos": [
+  "No ar",
+  "Privado"
+ ],
+ "demo": "https://ipitanga-justifica-frontend.vercel.app",
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "React Query"
+   ]
+  },
+  {
+   "categoria": "Back-end",
+   "nomes": [
+    "Express",
+    "TypeScript",
+    "Zod"
+   ]
+  },
+  {
+   "categoria": "Banco",
+   "nomes": [
+    "Supabase (PostgreSQL)"
+   ]
+  },
+  {
+   "categoria": "Recursos",
+   "nomes": [
+    "Tesseract.js (OCR)",
+    "Leitura de PDF",
+    "Excel",
+    "jsPDF"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/ipitanga-justifica/01-entrada-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Entrada",
+  "tipo": "tela"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/ipitanga-justifica/01-entrada-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Entrada",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/ipitanga-justifica/01-entrada-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Entrada no celular",
+   "tipo": "celular"
+  }
+ ],
+ "fatos": [
+  [
+   "17",
+   "commits"
+  ]
+ ],
+ "observacao": "Por enquanto só a tela de entrada do site publicado: as telas internas pedem login e mostram dados de alunos."
+}

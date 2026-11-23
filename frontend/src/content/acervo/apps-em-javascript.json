@@ -1,0 +1,269 @@
+{
+ "slug": "apps-em-javascript",
+ "nome": "Primeiros apps em JavaScript",
+ "tipo": "interface",
+ "formato": "compacta",
+ "data": "2025-12",
+ "resumo": "Os primeiros apps com JavaScript no navegador: lista de tarefas, álcool ou gasolina, frases motivacionais e lista de nomes.",
+ "contexto": [
+  "Estudo"
+ ],
+ "selos": [
+  "Grupo · 4"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ]
+  }
+ ],
+ "itens": [
+  {
+   "slug": "projeto-lista-tarefas",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/projeto-lista-tarefas",
+    "nome": "projeto-lista-tarefas",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "JavaScript",
+     1724
+    ],
+    [
+     "CSS",
+     1677
+    ],
+    [
+     "HTML",
+     638
+    ]
+   ],
+   "commits": 1,
+   "nome": "Lista de Tarefas",
+   "data": "2025-12",
+   "resumo": "Adiciona e remove tarefas.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/apps-em-javascript/02-com-tarefas-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Com tarefas",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/apps-em-javascript/02-com-tarefas-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Com tarefas",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/apps-em-javascript/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Vazia",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/apps-em-javascript/02-com-tarefas-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ]
+  },
+  {
+   "slug": "alcool-gasolina",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/alcool-gasolina",
+    "nome": "alcool-gasolina",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "JavaScript",
+     1153
+    ],
+    [
+     "HTML",
+     977
+    ],
+    [
+     "CSS",
+     749
+    ]
+   ],
+   "commits": 1,
+   "nome": "Álcool ou Gasolina",
+   "data": "2025-12",
+   "resumo": "Compara os preços e diz qual combustível compensa.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/apps-em-javascript/02-resultado-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Resultado",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/apps-em-javascript/02-resultado-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Resultado",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/apps-em-javascript/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Formulário",
+     "tipo": "tela"
+    }
+   ]
+  },
+  {
+   "slug": "frases-motivacionais",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/frases-motivacionais",
+    "nome": "frases-motivacionais",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "JavaScript",
+     2754
+    ],
+    [
+     "CSS",
+     774
+    ],
+    [
+     "HTML",
+     628
+    ]
+   ],
+   "commits": 1,
+   "nome": "Frases Motivacionais",
+   "data": "2025-12",
+   "resumo": "Sorteia uma frase a cada clique.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/apps-em-javascript/02-frase-gerada-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Frase gerada",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/apps-em-javascript/02-frase-gerada-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Frase gerada",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/apps-em-javascript/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    }
+   ]
+  },
+  {
+   "slug": "lista-nomes",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/lista-nomes",
+    "nome": "lista-nomes",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "CSS",
+     1366
+    ],
+    [
+     "JavaScript",
+     974
+    ],
+    [
+     "HTML",
+     747
+    ]
+   ],
+   "commits": 1,
+   "nome": "Lista de Nomes",
+   "data": "2025-12",
+   "resumo": "Carrega e pesquisa uma lista de usuários.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/apps-em-javascript/02-lista-carregada-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Lista carregada",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/apps-em-javascript/02-lista-carregada-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Lista carregada",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/apps-em-javascript/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    }
+   ]
+  }
+ ]
+}

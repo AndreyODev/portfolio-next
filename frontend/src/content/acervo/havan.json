@@ -1,0 +1,77 @@
+{
+ "slug": "havan",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/havan-landing-page",
+  "nome": "havan-landing-page",
+  "privado": false
+ },
+ "linguagens": [
+  [
+   "HTML",
+   4032
+  ],
+  [
+   "JavaScript",
+   1716
+  ],
+  [
+   "CSS",
+   967
+  ]
+ ],
+ "commits": 2,
+ "nome": "Havan (estudo)",
+ "tipo": "interface",
+ "formato": "compacta",
+ "data": "2026-01",
+ "resumo": "Recriação de estudo da página da Havan em dupla; a parte do Andrey é o carrossel do banner.",
+ "contexto": [
+  "Estudo",
+  "Equipe"
+ ],
+ "selos": [
+  "Estudo",
+  "Em dupla"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/havan/01-inicio-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Banner",
+  "tipo": "tela"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/havan/01-inicio-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Banner",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/havan/02-banner-seguinte-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Carrossel: próximo banner",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/havan/01-inicio-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Celular",
+   "tipo": "celular"
+  }
+ ],
+ "observacao": "Coautoria: Paulo Amorim (estrutura inicial). Só a seção do banner está implementada."
+}

@@ -1,0 +1,8 @@
+{
+ "origem": "Captura real da Etapa 3: o repositório foi executado nesta máquina e a tela capturada no Chromium headless.",
+ "repositorio": "https://github.com/AndreyODev/docflow",
+ "commit": null,
+ "arquivo_original": "pesquisa/acervo/capturas/docflow/02-inicio-390.png",
+ "como_rodou": "Backend Express + Prisma (tsx) com PostgreSQL 17 temporário e frontend gerado com vite build e servido por vite preview; capturado no Chromium headless.",
+ "data": "2026-11-23"
+}

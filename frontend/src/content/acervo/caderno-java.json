@@ -1,0 +1,12 @@
+{
+ "slug": "caderno-java",
+ "caderno": true,
+ "nome": "Java",
+ "data": "2026-07",
+ "texto": "os primeiros programas e anotações",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/java-studies",
+  "nome": "java-studies",
+  "privado": false
+ }
+}

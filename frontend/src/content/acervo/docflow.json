@@ -1,0 +1,143 @@
+{
+ "slug": "docflow",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/docflow",
+  "nome": "docflow",
+  "privado": true
+ },
+ "linguagens": [
+  [
+   "TypeScript",
+   190081
+  ],
+  [
+   "CSS",
+   2576
+  ],
+  [
+   "HTML",
+   844
+  ],
+  [
+   "JavaScript",
+   81
+  ]
+ ],
+ "commits": 6,
+ "nome": "DocFlow",
+ "tipo": "aplicacao",
+ "formato": "retrato",
+ "data": "2026-10",
+ "resumo": "Plataforma de criação de documentos: todo documento nasce de um pedido em texto, de um template ou de um assistente guiado.",
+ "contexto": [
+  "Pessoal"
+ ],
+ "selos": [
+  "Privado"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "TipTap",
+    "React Query",
+    "Tailwind CSS"
+   ]
+  },
+  {
+   "categoria": "Back-end",
+   "nomes": [
+    "Express",
+    "TypeScript",
+    "Prisma",
+    "JWT"
+   ]
+  },
+  {
+   "categoria": "Banco",
+   "nomes": [
+    "PostgreSQL",
+    "Supabase Storage (opcional)"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/docflow/03-documento-gerado-390.webp",
+  "largura": 390,
+  "altura": 844,
+  "legenda": "Documento gerado",
+  "tipo": "celular"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/docflow/02-inicio-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Início",
+   "tipo": "celular"
+  },
+  {
+   "src": "/images/acervo/docflow/03-documento-gerado-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Documento gerado a partir de um pedido",
+   "tipo": "celular"
+  },
+  {
+   "src": "/images/acervo/docflow/04-biblioteca-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Biblioteca de templates",
+   "tipo": "celular"
+  },
+  {
+   "src": "/images/acervo/docflow/05-assistente-de-template-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Assistente de um template",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/docflow/03-documento-gerado-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Editor no desktop",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/docflow/07-perfil-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Perfil",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/docflow/01-login-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Entrada",
+   "tipo": "tela"
+  }
+ ],
+ "fatos": [
+  [
+   "11",
+   "modelos no banco"
+  ],
+  [
+   "14",
+   "templates"
+  ],
+  [
+   "6",
+   "commits"
+  ]
+ ],
+ "ficha": {
+  "objetivo": "Evitar a página em branco: o documento começa por um pedido em texto, um template, um assistente guiado, um documento existente ou uma importação."
+ },
+ "observacao": "Nas capturas, o documento foi gerado pelo provedor de IA de demonstração do próprio projeto (mock), não por um modelo de IA real."
+}

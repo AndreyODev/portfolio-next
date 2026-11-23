@@ -1,0 +1,189 @@
+{
+ "slug": "gestao-de-materiais",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/sistema-gestao-materiais-construcao",
+  "nome": "sistema-gestao-materiais-construcao",
+  "privado": false
+ },
+ "linguagens": [
+  [
+   "Python",
+   71030
+  ],
+  [
+   "Mako",
+   504
+  ],
+  [
+   "Dockerfile",
+   291
+  ],
+  [
+   "Shell",
+   165
+  ]
+ ],
+ "commits": 16,
+ "nome": "Gestão de Materiais",
+ "tipo": "api",
+ "formato": "destaque",
+ "data": "2026-06",
+ "resumo": "API de estoque e compras de obra, com máquina de estados do pedido e regras que bloqueiam recebimento duplicado e estoque negativo.",
+ "contexto": [
+  "Faculdade"
+ ],
+ "selos": [
+  "Faculdade",
+  "11 testes"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Back-end",
+   "nomes": [
+    "Python",
+    "FastAPI",
+    "Pydantic v2"
+   ]
+  },
+  {
+   "categoria": "Banco",
+   "nomes": [
+    "PostgreSQL",
+    "SQLAlchemy",
+    "Alembic"
+   ]
+  },
+  {
+   "categoria": "Testes",
+   "nomes": [
+    "pytest",
+    "httpx"
+   ]
+  },
+  {
+   "categoria": "Infra",
+   "nomes": [
+    "Docker Compose (Postgres + Adminer)"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/gestao-de-materiais/01-swagger-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Endpoints no Swagger",
+  "tipo": "tela"
+ },
+ "rolagem": {
+  "src": "/images/acervo/gestao-de-materiais/01-swagger-pagina-1440-rolagem.webp",
+  "largura": 960,
+  "altura": 2027,
+  "legenda": "Todos os endpoints",
+  "tipo": "pagina"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/gestao-de-materiais/01-swagger-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Endpoints no Swagger",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/gestao-de-materiais/02-receber-pedido-1440.webp",
+   "largura": 1416,
+   "altura": 2000,
+   "legenda": "Pedido recebido (200)",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/gestao-de-materiais/03-recebimento-duplicado-1440.webp",
+   "largura": 1416,
+   "altura": 1752,
+   "legenda": "Recebimento duplicado bloqueado (409)",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/gestao-de-materiais/04-estoque-do-cimento-1440.webp",
+   "largura": 1416,
+   "altura": 1594,
+   "legenda": "Estoque atualizado",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/gestao-de-materiais/05-saida-maior-que-estoque-1440.webp",
+   "largura": 1416,
+   "altura": 2019,
+   "legenda": "Saída maior que o estoque (409)",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/gestao-de-materiais/06-saida-de-material-1440.webp",
+   "largura": 1416,
+   "altura": 1973,
+   "legenda": "Saída de material",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/gestao-de-materiais/07-movimentacoes-1440.webp",
+   "largura": 1416,
+   "altura": 2034,
+   "legenda": "Movimentações registradas",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/gestao-de-materiais/08-cnpj-duplicado-1440.webp",
+   "largura": 1416,
+   "altura": 2005,
+   "legenda": "CNPJ repetido (409)",
+   "tipo": "tela"
+  }
+ ],
+ "fatos": [
+  [
+   "11/11",
+   "testes passando"
+  ],
+  [
+   "23",
+   "rotas"
+  ],
+  [
+   "6",
+   "tabelas"
+  ],
+  [
+   "16",
+   "commits"
+  ]
+ ],
+ "ficha": {
+  "objetivo": "Controlar materiais de obra, fornecedores, pedidos de compra e estoque mantendo o saldo consistente: sem compras indevidas, recebimentos duplicados ou movimentações sem rastro.",
+  "funcionalidades": [
+   "Cadastro de materiais e fornecedores, com CNPJ único",
+   "Pedidos de compra com itens e total recalculado",
+   "Ciclo do pedido: aprovar, receber e cancelar",
+   "Estoque atualizado no recebimento e nas saídas manuais",
+   "Toda entrada e saída registrada para auditoria"
+  ],
+  "estados": {
+   "fluxo": [
+    "RASCUNHO",
+    "APROVADO",
+    "RECEBIDO"
+   ],
+   "terminais": [
+    "RECEBIDO",
+    "CANCELADO"
+   ]
+  },
+  "arquitetura": "Camadas: routers recebem as requisições, services concentram as regras e repositories cuidam da persistência. Recebimento e saída de estoque são transações com commit e rollback explícitos.",
+  "banco": "PostgreSQL com 6 tabelas (materiais, fornecedores, estoques, pedidos_compra, itens_pedido, movimentacoes_estoque) em 3 migrations do Alembic. Cada material tem um registro de estoque.",
+  "desafios": [
+   "Pedido sem itens não pode ser aprovado (ORDER_WITHOUT_ITEMS)",
+   "Recebimento duplicado é bloqueado (ORDER_ALREADY_RECEIVED)",
+   "Saída maior que o saldo é bloqueada (INSUFFICIENT_STOCK)",
+   "Índice no CNPJ porque a verificação de duplicidade é frequente"
+  ]
+ }
+}

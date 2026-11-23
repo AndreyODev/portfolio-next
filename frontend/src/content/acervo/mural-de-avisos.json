@@ -1,0 +1,110 @@
+{
+ "slug": "mural-de-avisos",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/mural-avisos-academicos",
+  "nome": "mural-avisos-academicos",
+  "privado": false
+ },
+ "linguagens": [
+  [
+   "Python",
+   6204
+  ],
+  [
+   "JavaScript",
+   2384
+  ],
+  [
+   "CSS",
+   1635
+  ],
+  [
+   "HTML",
+   1535
+  ]
+ ],
+ "commits": 11,
+ "nome": "Mural de Avisos",
+ "tipo": "api",
+ "formato": "compacta",
+ "data": "2026-10",
+ "resumo": "API de um mural de avisos acadêmicos, feita para um front-end fornecido pela disciplina.",
+ "contexto": [
+  "Faculdade"
+ ],
+ "selos": [
+  "Faculdade",
+  "4 testes"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Back-end",
+   "nomes": [
+    "Python",
+    "FastAPI",
+    "Pydantic"
+   ]
+  },
+  {
+   "categoria": "Testes",
+   "nomes": [
+    "unittest"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/mural-de-avisos/02-aviso-publicado-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Aviso publicado",
+  "tipo": "tela"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/mural-de-avisos/01-mural-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Mural",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/mural-de-avisos/02-aviso-publicado-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Aviso publicado",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/mural-de-avisos/03-swagger-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Endpoints",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/mural-de-avisos/04-prioridade-invalida-1440.webp",
+   "largura": 1416,
+   "altura": 2187,
+   "legenda": "Prioridade inválida (422)",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/mural-de-avisos/01-mural-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Celular",
+   "tipo": "celular"
+  }
+ ],
+ "fatos": [
+  [
+   "4/4",
+   "testes passando"
+  ],
+  [
+   "11",
+   "commits"
+  ]
+ ],
+ "observacao": "O front-end foi fornecido pela disciplina; o código do Andrey é a API."
+}

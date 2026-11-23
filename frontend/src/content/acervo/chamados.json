@@ -1,0 +1,318 @@
+{
+ "slug": "chamados",
+ "nome": "Chamados",
+ "tipo": "api",
+ "formato": "serie",
+ "data": "2026-09",
+ "resumo": "Três implementações de um sistema de chamados de suporte, de complexidade crescente: dados em memória, formulário com SQLite e um sistema planejado em equipe com PostgreSQL.",
+ "contexto": [
+  "Faculdade",
+  "Equipe"
+ ],
+ "selos": [
+  "Série · 3 versões",
+  "Em equipe"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Back-end",
+   "nomes": [
+    "Python",
+    "FastAPI",
+    "Pydantic"
+   ]
+  },
+  {
+   "categoria": "Banco",
+   "nomes": [
+    "SQLite",
+    "PostgreSQL"
+   ]
+  }
+ ],
+ "versoes": [
+  {
+   "slug": "api-chamados",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/api-chamados",
+    "nome": "api-chamados",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "Python",
+     1419
+    ]
+   ],
+   "commits": 15,
+   "rotulo": "Versão 1",
+   "nome": "API em memória",
+   "data": "2026-09",
+   "resumo": "Primeira API de chamados, atividade da disciplina Laboratório de Programação Full Stack: cadastra e consulta chamados guardados em memória.",
+   "tecnologias": [
+    {
+     "categoria": "Back-end",
+     "nomes": [
+      "Python",
+      "FastAPI",
+      "Pydantic",
+      "Uvicorn"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/chamados/03-listar-chamados-1440.webp",
+    "largura": 1416,
+    "altura": 1361,
+    "legenda": "Chamados listados",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/chamados/01-swagger-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Endpoints",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/02-criar-chamado-1440.webp",
+     "largura": 1416,
+     "altura": 1963,
+     "legenda": "Chamado criado (201)",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/03-listar-chamados-1440.webp",
+     "largura": 1416,
+     "altura": 1361,
+     "legenda": "Listagem",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/04-filtrar-por-status-1440.webp",
+     "largura": 1416,
+     "altura": 1808,
+     "legenda": "Filtro por status",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/05-chamado-inexistente-1440.webp",
+     "largura": 1416,
+     "altura": 1564,
+     "legenda": "Chamado inexistente (404)",
+     "tipo": "tela"
+    }
+   ],
+   "fatos": [
+    [
+     "5",
+     "rotas"
+    ],
+    [
+     "15",
+     "commits"
+    ]
+   ]
+  },
+  {
+   "slug": "formulario-de-chamados",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/formulario-fastapi-pydantic-sqlite",
+    "nome": "formulario-fastapi-pydantic-sqlite",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "Python",
+     4580
+    ],
+    [
+     "JavaScript",
+     2165
+    ],
+    [
+     "HTML",
+     1930
+    ],
+    [
+     "CSS",
+     1883
+    ]
+   ],
+   "commits": 11,
+   "rotulo": "Versão 2",
+   "nome": "Formulário e SQLite",
+   "data": "2026-09",
+   "resumo": "Um formulário no navegador envia os chamados para a API, que valida os campos com Pydantic e salva em SQLite.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+     ]
+    },
+    {
+     "categoria": "Back-end",
+     "nomes": [
+      "Python",
+      "FastAPI",
+      "Pydantic"
+     ]
+    },
+    {
+     "categoria": "Banco",
+     "nomes": [
+      "SQLite"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/chamados/02-chamado-enviado-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Chamado enviado",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/chamados/01-formulario-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Formulário",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/02-chamado-enviado-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Chamado enviado e salvo",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/03-swagger-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Endpoints",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/04-listar-chamados-1440.webp",
+     "largura": 1416,
+     "altura": 1521,
+     "legenda": "Chamados no banco",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/01-formulario-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ],
+   "fatos": [
+    [
+     "11",
+     "commits"
+    ]
+   ]
+  },
+  {
+   "slug": "projeto-chamados",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/projeto-chamados",
+    "nome": "projeto-chamados",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "Python",
+     7303
+    ],
+    [
+     "PLpgSQL",
+     128
+    ]
+   ],
+   "commits": 69,
+   "rotulo": "Versão 3",
+   "nome": "Sistema em equipe",
+   "data": "2026-08",
+   "resumo": "Sistema de chamados planejado por uma equipe de cinco pessoas: planejamento, diagrama de arquitetura, migration e API com PostgreSQL.",
+   "tecnologias": [
+    {
+     "categoria": "Back-end",
+     "nomes": [
+      "Python",
+      "FastAPI",
+      "psycopg"
+     ]
+    },
+    {
+     "categoria": "Banco",
+     "nomes": [
+      "PostgreSQL"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/chamados/03-listar-chamados-1440.webp",
+    "largura": 1416,
+    "altura": 1549,
+    "legenda": "Chamados no PostgreSQL",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/chamados/01-swagger-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Endpoints",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/02-registrar-chamado-1440.webp",
+     "largura": 1416,
+     "altura": 2029,
+     "legenda": "Chamado registrado (201)",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/03-listar-chamados-1440.webp",
+     "largura": 1416,
+     "altura": 1549,
+     "legenda": "Listagem",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/04-prioridade-invalida-1440.webp",
+     "largura": 1416,
+     "altura": 2061,
+     "legenda": "Prioridade inválida (400)",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/chamados/05-chamado-inexistente-1440.webp",
+     "largura": 1416,
+     "altura": 1682,
+     "legenda": "Chamado inexistente (404)",
+     "tipo": "tela"
+    }
+   ],
+   "fatos": [
+    [
+     "69",
+     "commits (63 do Andrey)"
+    ],
+    [
+     "5",
+     "pessoas na equipe"
+    ]
+   ],
+   "observacao": "Trabalho em equipe com pull requests; o README lista os cinco integrantes."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "slug": "caderno-programacao-web",
+ "caderno": true,
+ "nome": "Programação de Web Sites",
+ "data": "2025-12",
+ "texto": "exercícios da disciplina da faculdade",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/web-development-studies",
+  "nome": "web-development-studies",
+  "privado": false
+ }
+}

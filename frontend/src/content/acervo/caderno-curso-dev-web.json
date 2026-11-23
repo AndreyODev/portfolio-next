@@ -1,0 +1,12 @@
+{
+ "slug": "caderno-curso-dev-web",
+ "caderno": true,
+ "nome": "Curso de desenvolvimento web",
+ "data": "2025-11",
+ "texto": "o curso que reúne os cadernos de JavaScript, React e Node",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/curso-dev-web",
+  "nome": "curso-dev-web",
+  "privado": false
+ }
+}

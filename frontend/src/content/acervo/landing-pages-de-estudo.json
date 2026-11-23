@@ -1,0 +1,197 @@
+{
+ "slug": "landing-pages-de-estudo",
+ "nome": "Landing pages de estudo",
+ "tipo": "interface",
+ "formato": "compacta",
+ "data": "2025-12",
+ "resumo": "Três landing pages de estudo em HTML e CSS: delivery de comida, motos e um hotel.",
+ "contexto": [
+  "Estudo"
+ ],
+ "selos": [
+  "Grupo · 3"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ]
+  }
+ ],
+ "itens": [
+  {
+   "slug": "food-delivery",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/food-delivery",
+    "nome": "food-delivery",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "CSS",
+     5626
+    ],
+    [
+     "HTML",
+     4733
+    ],
+    [
+     "JavaScript",
+     157
+    ]
+   ],
+   "commits": 1,
+   "nome": "Food Delivery",
+   "data": "2025-12",
+   "resumo": "Landing de delivery de comida.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Início",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ]
+  },
+  {
+   "slug": "ridex",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/ridex",
+    "nome": "ridex",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "CSS",
+     4266
+    ],
+    [
+     "HTML",
+     2952
+    ],
+    [
+     "JavaScript",
+     1149
+    ]
+   ],
+   "commits": 1,
+   "nome": "RideX",
+   "data": "2025-12",
+   "resumo": "Landing de motos com troca de modelos.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Início",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ]
+  },
+  {
+   "slug": "projeto-chale-hotel",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/projeto-chale-hotel",
+    "nome": "projeto-chale-hotel",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "HTML",
+     4601
+    ],
+    [
+     "CSS",
+     2910
+    ]
+   ],
+   "commits": 1,
+   "nome": "Chalé Hotel",
+   "data": "2026-09",
+   "resumo": "Página de um hotel com apartamentos, restaurante e piscina.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Início",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ]
+  }
+ ]
+}

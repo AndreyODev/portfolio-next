@@ -1,0 +1,130 @@
+{
+ "slug": "api-de-produtos",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/gerenciamento-produtos",
+  "nome": "gerenciamento-produtos",
+  "privado": false
+ },
+ "linguagens": [
+  [
+   "Python",
+   22388
+  ],
+  [
+   "Shell",
+   3155
+  ],
+  [
+   "PowerShell",
+   2895
+  ],
+  [
+   "Mako",
+   704
+  ],
+  [
+   "Dockerfile",
+   210
+  ]
+ ],
+ "commits": 1,
+ "nome": "API de Produtos",
+ "tipo": "api",
+ "formato": "compacta",
+ "data": "2026-06",
+ "resumo": "CRUD de produtos com filtro de ativos, paginação e validação, organizado em camadas e testado por camada.",
+ "contexto": [],
+ "selos": [
+  "16 testes"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Back-end",
+   "nomes": [
+    "Python",
+    "FastAPI",
+    "Pydantic"
+   ]
+  },
+  {
+   "categoria": "Banco",
+   "nomes": [
+    "PostgreSQL",
+    "SQLAlchemy",
+    "Alembic"
+   ]
+  },
+  {
+   "categoria": "Testes",
+   "nomes": [
+    "pytest",
+    "pytest-cov"
+   ]
+  },
+  {
+   "categoria": "Infra",
+   "nomes": [
+    "Docker Compose"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/api-de-produtos/02-ativos-paginados-1440.webp",
+  "largura": 1416,
+  "altura": 2054,
+  "legenda": "Produtos ativos, paginados",
+  "tipo": "tela"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/api-de-produtos/01-swagger-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Endpoints",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/api-de-produtos/02-ativos-paginados-1440.webp",
+   "largura": 1416,
+   "altura": 2054,
+   "legenda": "Filtro de ativos com paginação",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/api-de-produtos/03-criar-produto-1440.webp",
+   "largura": 1416,
+   "altura": 2015,
+   "legenda": "Cadastro (201)",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/api-de-produtos/04-preco-invalido-1440.webp",
+   "largura": 1416,
+   "altura": 2159,
+   "legenda": "Preço inválido recusado (422)",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/api-de-produtos/05-produto-inexistente-1440.webp",
+   "largura": 1416,
+   "altura": 1602,
+   "legenda": "Produto inexistente (404)",
+   "tipo": "tela"
+  }
+ ],
+ "fatos": [
+  [
+   "16",
+   "testes de rota passando"
+  ],
+  [
+   "5",
+   "rotas"
+  ],
+  [
+   "1",
+   "commit"
+  ]
+ ],
+ "observacao": "Os testes de repositório e de serviço têm o endereço do banco fixo no código e não rodaram."
+}

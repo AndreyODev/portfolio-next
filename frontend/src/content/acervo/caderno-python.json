@@ -1,0 +1,12 @@
+{
+ "slug": "caderno-python",
+ "caderno": true,
+ "nome": "Python",
+ "data": "2024-09",
+ "texto": "algoritmos, pensamento computacional e orientação a objetos, desde o primeiro período",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/python-studies",
+  "nome": "python-studies",
+  "privado": false
+ }
+}

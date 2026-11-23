@@ -1,0 +1,126 @@
+{
+ "slug": "ipitanga-books",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/biblioteca-jardim-ipitangas",
+  "nome": "biblioteca-jardim-ipitangas",
+  "privado": true
+ },
+ "linguagens": [
+  [
+   "TypeScript",
+   787611
+  ],
+  [
+   "Python",
+   91761
+  ],
+  [
+   "JavaScript",
+   45339
+  ],
+  [
+   "PLpgSQL",
+   37759
+  ],
+  [
+   "PowerShell",
+   16251
+  ],
+  [
+   "Shell",
+   5023
+  ],
+  [
+   "CSS",
+   2786
+  ],
+  [
+   "HTML",
+   743
+  ],
+  [
+   "Batchfile",
+   100
+  ]
+ ],
+ "commits": 67,
+ "nome": "Ipitanga Books",
+ "tipo": "aplicacao",
+ "formato": "media",
+ "data": "2026-05",
+ "resumo": "Sistema de biblioteca escolar: acervo, empréstimos, reservas, alunos e professores.",
+ "contexto": [],
+ "selos": [
+  "No ar",
+  "Privado"
+ ],
+ "demo": "https://ipitanga-books.vercel.app",
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "React Query",
+    "Recharts",
+    "jsPDF"
+   ]
+  },
+  {
+   "categoria": "Back-end",
+   "nomes": [
+    "Express",
+    "TypeScript",
+    "JWT",
+    "Jest"
+   ]
+  },
+  {
+   "categoria": "Banco",
+   "nomes": [
+    "Supabase (PostgreSQL)"
+   ]
+  },
+  {
+   "categoria": "Infra",
+   "nomes": [
+    "Backup diário com GitHub Actions"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/ipitanga-books/01-entrada-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Entrada",
+  "tipo": "tela"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/ipitanga-books/01-entrada-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Entrada",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/ipitanga-books/01-entrada-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Entrada no celular",
+   "tipo": "celular"
+  }
+ ],
+ "fatos": [
+  [
+   "67",
+   "commits"
+  ],
+  [
+   "9",
+   "tabelas"
+  ]
+ ],
+ "observacao": "Por enquanto só a tela de entrada do site publicado: as telas internas pedem login e mostram dados reais."
+}

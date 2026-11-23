@@ -1,0 +1,488 @@
+{
+ "slug": "primeiros-sites",
+ "nome": "Primeiros sites",
+ "tipo": "interface",
+ "formato": "media",
+ "data": "2025-10",
+ "resumo": "Os primeiros sites, de outubro a dezembro de 2025, em HTML e CSS. A página da agência foi feita duas vezes: com float e depois com Flexbox e Grid.",
+ "contexto": [
+  "Estudo"
+ ],
+ "selos": [
+  "Grupo · 8"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "HTML",
+    "CSS"
+   ]
+  }
+ ],
+ "itens": [
+  {
+   "slug": "projeto-html",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/projeto-html",
+    "nome": "projeto-html",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "HTML",
+     7057
+    ]
+   ],
+   "commits": 1,
+   "nome": "Unes",
+   "data": "2025-10",
+   "resumo": "Site de uma universidade, com três páginas: o primeiro do acervo.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Início",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/02-quem-somos-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Quem somos",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/03-contato-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Contato",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ]
+  },
+  {
+   "slug": "projeto-annabella",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/projeto-annabella",
+    "nome": "projeto-annabella",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "HTML",
+     8154
+    ],
+    [
+     "CSS",
+     547
+    ]
+   ],
+   "commits": 1,
+   "nome": "Anna Bella",
+   "data": "2025-10",
+   "resumo": "Site de uma modelo, com biografia, campanhas e contato.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Início",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/02-biografia-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Biografia",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/03-campanhas-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Campanhas",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/04-contato-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Contato",
+     "tipo": "tela"
+    }
+   ]
+  },
+  {
+   "slug": "projeto-tecblog",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/projeto-tecblog",
+    "nome": "projeto-tecblog",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "HTML",
+     3821
+    ],
+    [
+     "CSS",
+     2083
+    ]
+   ],
+   "commits": 2,
+   "nome": "TecBlog",
+   "data": "2025-10",
+   "resumo": "Página principal de um blog de tecnologia, com layout em float.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Início",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ]
+  },
+  {
+   "slug": "projeto-site-noticias-cidade",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/projeto-site-noticias-cidade",
+    "nome": "projeto-site-noticias-cidade",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "HTML",
+     21489
+    ],
+    [
+     "CSS",
+     3778
+    ]
+   ],
+   "commits": 1,
+   "nome": "Notícias da Cidade",
+   "data": "2025-11",
+   "resumo": "Portal de notícias com oito páginas.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Início",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/03-fotos-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Fotos",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ]
+  },
+  {
+   "slug": "projeto-medium",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/projeto-medium",
+    "nome": "projeto-medium",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "HTML",
+     3890
+    ],
+    [
+     "CSS",
+     2600
+    ]
+   ],
+   "commits": 1,
+   "nome": "Medium (estudo)",
+   "data": "2025-11",
+   "resumo": "Página inicial inspirada no Medium.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Início",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ]
+  },
+  {
+   "slug": "projeto-zoom",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/projeto-zoom",
+    "nome": "projeto-zoom",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "CSS",
+     2371
+    ],
+    [
+     "HTML",
+     2084
+    ]
+   ],
+   "commits": 1,
+   "nome": "Zoom (estudo)",
+   "data": "2025-12",
+   "resumo": "Página inspirada no Zoom.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Início",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ]
+  },
+  {
+   "slug": "projeto-agencia",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/projeto-agencia",
+    "nome": "projeto-agencia",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "HTML",
+     5454
+    ],
+    [
+     "CSS",
+     3854
+    ]
+   ],
+   "commits": 1,
+   "nome": "Agência (float)",
+   "data": "2025-12",
+   "resumo": "A página da agência com float.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Início",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ]
+  },
+  {
+   "slug": "projeto-agencia-flexgrid",
+   "repositorio": {
+    "url": "https://github.com/AndreyODev/projeto-agencia-flexgrid",
+    "nome": "projeto-agencia-flexgrid",
+    "privado": false
+   },
+   "linguagens": [
+    [
+     "CSS",
+     3922
+    ],
+    [
+     "HTML",
+     3258
+    ]
+   ],
+   "commits": 1,
+   "nome": "Agência (Flexbox e Grid)",
+   "data": "2025-12",
+   "resumo": "A mesma página refeita com Flexbox e Grid.",
+   "tecnologias": [
+    {
+     "categoria": "Front-end",
+     "nomes": [
+      "HTML",
+      "CSS"
+     ]
+    }
+   ],
+   "capa": {
+    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "largura": 1440,
+    "altura": 900,
+    "legenda": "Início",
+    "tipo": "tela"
+   },
+   "galeria": [
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "largura": 1440,
+     "altura": 900,
+     "legenda": "Início",
+     "tipo": "tela"
+    },
+    {
+     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "largura": 390,
+     "altura": 844,
+     "legenda": "Celular",
+     "tipo": "celular"
+    }
+   ]
+  }
+ ]
+}

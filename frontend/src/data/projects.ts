@@ -2,7 +2,7 @@ import type { Project } from "@/types/project";
 
 /**
  * Entregas exibidas na home: projetos concluídos e publicados. Repositórios que não estão no ar
- * (estudos, faculdade, projetos em construção) vão para `repositorios.ts`, na seção Projetos.
+ * (estudos, faculdade, projetos em construção) vão para `src/content/acervo/`, na seção Projetos (Acervo).
  * Para adicionar uma entrega, copie um bloco e ajuste.
  * O site ordena pela data (mais recente primeiro); empate mantém a ordem do arquivo.
  * Com `image`, o projeto vira uma linha com a tela; sem, uma faixa tipográfica.

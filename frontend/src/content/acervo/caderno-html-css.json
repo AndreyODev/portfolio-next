@@ -1,0 +1,12 @@
+{
+ "slug": "caderno-html-css",
+ "caderno": true,
+ "nome": "HTML e CSS",
+ "data": "2025-11",
+ "texto": "86 páginas de exercícios do curso",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/html-css",
+  "nome": "html-css",
+  "privado": false
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "slug": "caderno-node-express",
+ "caderno": true,
+ "nome": "Node e Express",
+ "data": "2026-01",
+ "texto": "servidor HTTP e as primeiras rotas de API",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/nodejs-express",
+  "nome": "nodejs-express",
+  "privado": false
+ }
+}

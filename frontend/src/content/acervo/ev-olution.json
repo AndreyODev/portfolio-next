@@ -1,0 +1,73 @@
+{
+ "slug": "ev-olution",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/ev-website",
+  "nome": "ev-website",
+  "privado": false
+ },
+ "linguagens": [
+  [
+   "JavaScript",
+   5021
+  ],
+  [
+   "CSS",
+   1647
+  ],
+  [
+   "HTML",
+   732
+  ]
+ ],
+ "commits": 1,
+ "nome": "EV-olution",
+ "tipo": "interface",
+ "formato": "compacta",
+ "data": "2026-02",
+ "resumo": "Página de carros elétricos em React com vídeo de fundo e troca de cenas.",
+ "contexto": [
+  "Estudo"
+ ],
+ "selos": [
+  "Estudo"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "React",
+    "Vite"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/ev-olution/02-segunda-cena-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Segunda cena",
+  "tipo": "tela"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/ev-olution/01-inicio-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Início",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/ev-olution/02-segunda-cena-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Segunda cena",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/ev-olution/01-inicio-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Celular (sem layout próprio)",
+   "tipo": "celular"
+  }
+ ]
+}

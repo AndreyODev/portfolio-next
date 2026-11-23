@@ -1,0 +1,125 @@
+{
+ "slug": "reservas-de-laboratorios",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/reservas-laboratorios",
+  "nome": "reservas-laboratorios",
+  "privado": false
+ },
+ "linguagens": [
+  [
+   "Python",
+   7166
+  ],
+  [
+   "JavaScript",
+   2044
+  ],
+  [
+   "HTML",
+   1722
+  ],
+  [
+   "CSS",
+   761
+  ]
+ ],
+ "commits": 13,
+ "nome": "Reservas de Laboratórios",
+ "tipo": "sistema",
+ "formato": "media",
+ "data": "2026-10",
+ "resumo": "Reservas de laboratório pelo navegador; a API impede duas reservas ativas no mesmo laboratório, dia e turno.",
+ "contexto": [],
+ "selos": [],
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "HTML",
+    "CSS",
+    "JavaScript (fetch)"
+   ]
+  },
+  {
+   "categoria": "Back-end",
+   "nomes": [
+    "Python",
+    "FastAPI",
+    "Pydantic"
+   ]
+  },
+  {
+   "categoria": "Banco",
+   "nomes": [
+    "SQLite"
+   ]
+  },
+  {
+   "categoria": "Testes",
+   "nomes": [
+    "pytest"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/reservas-de-laboratorios/02-conflito-de-horario-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Conflito de horário",
+  "tipo": "tela"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/reservas-de-laboratorios/01-reservas-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Reservas",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/reservas-de-laboratorios/02-conflito-de-horario-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Conflito de horário (409)",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/reservas-de-laboratorios/03-filtro-confirmadas-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Filtro por status",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/reservas-de-laboratorios/04-swagger-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Endpoints",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/reservas-de-laboratorios/05-conflito-409-1440.webp",
+   "largura": 1416,
+   "altura": 2065,
+   "legenda": "Conflito no Swagger",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/reservas-de-laboratorios/01-reservas-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Celular",
+   "tipo": "celular"
+  }
+ ],
+ "fatos": [
+  [
+   "5",
+   "rotas"
+  ],
+  [
+   "13",
+   "commits"
+  ]
+ ]
+}

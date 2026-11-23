@@ -1,0 +1,12 @@
+{
+ "slug": "caderno-cpp",
+ "caderno": true,
+ "nome": "C++",
+ "data": "2025-12",
+ "texto": "estruturas de dados",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/cpp-studies",
+  "nome": "cpp-studies",
+  "privado": false
+ }
+}

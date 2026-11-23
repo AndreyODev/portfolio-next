@@ -1,0 +1,82 @@
+{
+ "slug": "cineanime",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/cine-anime",
+  "nome": "cine-anime",
+  "privado": false
+ },
+ "linguagens": [
+  [
+   "CSS",
+   6355
+  ],
+  [
+   "HTML",
+   5046
+  ],
+  [
+   "JavaScript",
+   2345
+  ]
+ ],
+ "commits": 6,
+ "nome": "CineAnime",
+ "tipo": "interface",
+ "formato": "media",
+ "data": "2026-02",
+ "resumo": "Carrossel de animes em que o fundo, o texto e os botões mudam a cada título, com miniaturas e busca com sugestões, sem back-end.",
+ "contexto": [
+  "Estudo"
+ ],
+ "selos": [
+  "Estudo"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/cineanime/02-proximo-titulo-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Carrossel",
+  "tipo": "tela"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/cineanime/01-inicio-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Início",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/cineanime/02-proximo-titulo-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Próximo título",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/cineanime/03-busca-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Busca com sugestões",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/cineanime/01-inicio-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Celular",
+   "tipo": "celular"
+  }
+ ],
+ "observacao": "Estudo inspirado num layout de vídeo do YouTube, creditado no README; o código foi reescrito."
+}

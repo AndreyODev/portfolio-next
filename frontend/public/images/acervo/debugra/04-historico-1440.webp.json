@@ -1,0 +1,8 @@
+{
+ "origem": "Captura real da Etapa 3: o repositório foi executado nesta máquina e a tela capturada no Chromium headless.",
+ "repositorio": "https://github.com/AndreyODev/debugra",
+ "commit": "002023a",
+ "arquivo_original": "pesquisa/acervo/capturas/debugra/04-historico-1440.png",
+ "como_rodou": "Interface web do Debugra (vite preview) no Chromium headless, em 1440x900 e 480x760.",
+ "data": "2026-11-20"
+}

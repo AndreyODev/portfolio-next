@@ -1,0 +1,176 @@
+{
+ "slug": "radar-de-oportunidades",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/prospeccao-lead",
+  "nome": "prospeccao-lead",
+  "privado": true
+ },
+ "linguagens": [
+  [
+   "JavaScript",
+   316545
+  ],
+  [
+   "CSS",
+   46870
+  ],
+  [
+   "HTML",
+   18565
+  ],
+  [
+   "Shell",
+   6845
+  ]
+ ],
+ "commits": 5,
+ "nome": "Radar de Oportunidades",
+ "tipo": "aplicacao",
+ "formato": "destaque",
+ "data": "2026-11",
+ "resumo": "Ferramenta de prospecção comercial: cadastra empresas da Região dos Lagos, registra análises e demonstrações e acompanha cada negociação por etapas.",
+ "contexto": [
+  "Pessoal"
+ ],
+ "selos": [
+  "Privado",
+  "97 testes"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "HTML",
+    "CSS",
+    "JavaScript (sem build)"
+   ]
+  },
+  {
+   "categoria": "Back-end",
+   "nomes": [
+    "Node.js",
+    "Express 5",
+    "Zod",
+    "Helmet",
+    "pino"
+   ]
+  },
+  {
+   "categoria": "Banco",
+   "nomes": [
+    "PostgreSQL (SQL puro)",
+    "node-pg-migrate"
+   ]
+  },
+  {
+   "categoria": "Testes",
+   "nomes": [
+    "node:test",
+    "Supertest"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/radar-de-oportunidades/02-painel-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Painel",
+  "tipo": "tela"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/radar-de-oportunidades/02-painel-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Painel",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/radar-de-oportunidades/05-pipeline-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Pipeline por etapas",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/radar-de-oportunidades/04-empresas-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Empresas",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/radar-de-oportunidades/10-empresa-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Ficha de uma empresa",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/radar-de-oportunidades/03-oportunidades-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Oportunidades",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/radar-de-oportunidades/08-prospeccao-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Prospecção",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/radar-de-oportunidades/09-configuracoes-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Configurações",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/radar-de-oportunidades/01-login-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Entrada",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/radar-de-oportunidades/02-painel-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Painel no celular",
+   "tipo": "celular"
+  }
+ ],
+ "fatos": [
+  [
+   "97/97",
+   "testes passando"
+  ],
+  [
+   "58",
+   "rotas"
+  ],
+  [
+   "12",
+   "páginas"
+  ],
+  [
+   "5",
+   "commits"
+  ]
+ ],
+ "ficha": {
+  "objetivo": "Encontrar empresas que precisam melhorar a presença digital e acompanhar cada negociação, com foco inicial na Região dos Lagos.",
+  "funcionalidades": [
+   "Painel com indicadores e prioridades do dia",
+   "Cadastro e importação de empresas",
+   "Pipeline por etapas com histórico de mudanças",
+   "Análises, demonstrações e abordagens por empresa",
+   "Configuração da região, das categorias e das etapas"
+  ],
+  "arquitetura": "O Express serve o front-end e a API na mesma origem, sem CORS. A API segue routes → controllers → services → repositories.",
+  "banco": "PostgreSQL com SQL puro, sem ORM. As migrations usam node-pg-migrate e há papéis separados para a aplicação e para as migrations."
+ },
+ "observacao": "Capturado com o banco e o usuário de teste criados pelos scripts do próprio projeto e com as empresas fictícias do seed."
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "perfil-no-github",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/AndreyODev",
+  "nome": "AndreyODev",
+  "privado": false
+ },
+ "linguagens": [
+  [
+   "JavaScript",
+   18588
+  ]
+ ],
+ "commits": 262,
+ "nome": "Perfil no GitHub",
+ "tipo": "marco",
+ "formato": "compacta",
+ "data": "2025-08",
+ "resumo": "README do perfil com imagens geradas todo dia por GitHub Actions: o Pac-Man percorre o calendário de contribuições e os troféus são atualizados por scripts em Node.",
+ "contexto": [
+  "Pessoal"
+ ],
+ "selos": [
+  "Automação"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Automação",
+   "nomes": [
+    "GitHub Actions",
+    "Node.js",
+    "SVG"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/perfil-no-github/01-perfil-no-github-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Perfil",
+  "tipo": "tela"
+ },
+ "rolagem": {
+  "src": "/images/acervo/perfil-no-github/01-perfil-no-github-pagina-1440-rolagem.webp",
+  "largura": 960,
+  "altura": 2173,
+  "legenda": "Perfil inteiro",
+  "tipo": "pagina"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/perfil-no-github/01-perfil-no-github-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Perfil no GitHub",
+   "tipo": "tela"
+  }
+ ],
+ "fatos": [
+  [
+   "262",
+   "commits, quase todos automáticos"
+  ]
+ ]
+}

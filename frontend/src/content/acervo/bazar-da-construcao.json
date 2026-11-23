@@ -1,0 +1,186 @@
+{
+ "slug": "bazar-da-construcao",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/bazar-construcao",
+  "nome": "bazar-construcao",
+  "privado": true
+ },
+ "linguagens": [
+  [
+   "TypeScript",
+   232664
+  ],
+  [
+   "CSS",
+   5617
+  ],
+  [
+   "Shell",
+   2427
+  ],
+  [
+   "HTML",
+   1306
+  ]
+ ],
+ "commits": 6,
+ "nome": "Bazar da Construção",
+ "tipo": "aplicacao",
+ "formato": "destaque",
+ "data": "2026-11",
+ "resumo": "Site e catálogo de uma loja de materiais de construção em Praia Seca (Araruama): o visitante explora categorias e marcas, monta uma lista de interesse e fala com a loja pelo WhatsApp, sem checkout.",
+ "contexto": [
+  "Cliente"
+ ],
+ "selos": [
+  "Cliente",
+  "Privado",
+  "39 testes"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "React Router"
+   ]
+  },
+  {
+   "categoria": "Back-end",
+   "nomes": [
+    "Express",
+    "TypeScript",
+    "Prisma",
+    "Zod",
+    "Swagger",
+    "Helmet"
+   ]
+  },
+  {
+   "categoria": "Banco",
+   "nomes": [
+    "PostgreSQL"
+   ]
+  },
+  {
+   "categoria": "Testes",
+   "nomes": [
+    "Vitest",
+    "Supertest"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/bazar-da-construcao/01-inicio-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Início",
+  "tipo": "tela"
+ },
+ "rolagem": {
+  "src": "/images/acervo/bazar-da-construcao/01-inicio-pagina-1440-rolagem.webp",
+  "largura": 960,
+  "altura": 2418,
+  "legenda": "Página inicial inteira",
+  "tipo": "pagina"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/bazar-da-construcao/01-inicio-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Início",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/bazar-da-construcao/02-catalogo-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Catálogo",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/bazar-da-construcao/03-categoria-hidraulica-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Categoria",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/bazar-da-construcao/04-produto-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Produto",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/bazar-da-construcao/05-lista-de-interesse-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Lista de interesse",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/bazar-da-construcao/06-a-loja-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "A loja",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/bazar-da-construcao/07-contato-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Contato",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/bazar-da-construcao/08-swagger-api-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "API documentada no Swagger",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/bazar-da-construcao/01-inicio-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Início no celular",
+   "tipo": "celular"
+  }
+ ],
+ "fatos": [
+  [
+   "39/39",
+   "testes passando"
+  ],
+  [
+   "6",
+   "modelos no banco"
+  ],
+  [
+   "3",
+   "projetos independentes"
+  ],
+  [
+   "6",
+   "commits"
+  ]
+ ],
+ "ficha": {
+  "objetivo": "Apresentar a loja e o catálogo e levar a conversa para o WhatsApp. Não há pagamento online nem reserva de estoque.",
+  "funcionalidades": [
+   "Catálogo com busca e filtros por categoria e marca",
+   "Página do produto com consulta pelo WhatsApp",
+   "Lista de interesse enviada numa única mensagem",
+   "Páginas da loja e de contato",
+   "API documentada no Swagger e sitemap"
+  ],
+  "arquitetura": "Três projetos independentes (frontend, backend e database). O site abre mesmo sem a API, e a API responde 503 nas rotas de dados quando o banco está fora.",
+  "banco": "PostgreSQL com Prisma: categorias, marcas, produtos, orçamentos, itens do orçamento e mensagens de contato, com migrations e seed de dados demonstrativos."
+ },
+ "observacao": "Os produtos das capturas são os dados demonstrativos do seed do projeto, sem foto nem preço."
+}

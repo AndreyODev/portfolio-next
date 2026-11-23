@@ -155,7 +155,12 @@
       {
         "name": "entra-na-tela",
         "value": "animation-timeline: view(), 24px",
-        "purpose": "Linhas das Entregas e da Stack e retrato do Sobre; sem suporte, aparecem prontos."
+        "purpose": "Linhas das Entregas e da Stack, cards e cadernos do Acervo e retrato do Sobre; sem suporte, aparecem prontos. A seção precisa de overflow: clip (com hidden a animação fica parada)."
+      },
+      {
+        "name": "rolagem-da-captura",
+        "value": "top 0→100% e translate 0→-100% em 7s linear",
+        "purpose": "No Acervo, a captura de página inteira desce até o fim no hover do card, como quem rola o site."
       }
     ],
     "breakpoints": [

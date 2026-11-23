@@ -1,0 +1,79 @@
+{
+ "slug": "oficina-mecanica",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/mecanica-automotiva",
+  "nome": "mecanica-automotiva",
+  "privado": false
+ },
+ "linguagens": [
+  [
+   "CSS",
+   16602
+  ],
+  [
+   "HTML",
+   11551
+  ],
+  [
+   "JavaScript",
+   365
+  ]
+ ],
+ "commits": 31,
+ "nome": "Oficina Mecânica",
+ "tipo": "interface",
+ "formato": "media",
+ "data": "2026-01",
+ "resumo": "Landing page de uma oficina mecânica, responsiva, com o CSS separado por seção.",
+ "contexto": [],
+ "selos": [
+  "31 commits"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Front-end",
+   "nomes": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/oficina-mecanica/01-inicio-1440.webp",
+  "largura": 1440,
+  "altura": 900,
+  "legenda": "Início",
+  "tipo": "tela"
+ },
+ "rolagem": {
+  "src": "/images/acervo/oficina-mecanica/01-inicio-pagina-1440-rolagem.webp",
+  "largura": 960,
+  "altura": 3706,
+  "legenda": "Página inteira",
+  "tipo": "pagina"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/oficina-mecanica/01-inicio-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Início",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/oficina-mecanica/01-inicio-390.webp",
+   "largura": 390,
+   "altura": 844,
+   "legenda": "Celular",
+   "tipo": "celular"
+  }
+ ],
+ "fatos": [
+  [
+   "31",
+   "commits (28 do Andrey)"
+  ]
+ ],
+ "observacao": "Coautoria: Ismael Pereira (3 commits). Uma imagem de fundo citada no CSS não está no repositório."
+}

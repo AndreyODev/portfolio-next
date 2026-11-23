@@ -1,0 +1,129 @@
+{
+ "slug": "debugra",
+ "repositorio": {
+  "url": "https://github.com/AndreyODev/debugra",
+  "nome": "debugra",
+  "privado": true
+ },
+ "linguagens": [
+  [
+   "TypeScript",
+   132627
+  ],
+  [
+   "Rust",
+   10815
+  ],
+  [
+   "CSS",
+   3500
+  ],
+  [
+   "JavaScript",
+   3345
+  ],
+  [
+   "HTML",
+   396
+  ]
+ ],
+ "commits": 8,
+ "nome": "Debugra",
+ "tipo": "aplicacao",
+ "formato": "retrato",
+ "data": "2026-10",
+ "resumo": "Assistente de depuração numa janela flutuante sobre o editor: recebe o erro colado, capturado da tela ou do terminal, identifica a linguagem e explica o problema.",
+ "contexto": [
+  "Pessoal"
+ ],
+ "selos": [
+  "Desktop",
+  "Privado"
+ ],
+ "tecnologias": [
+  {
+   "categoria": "Desktop",
+   "nomes": [
+    "Tauri 2",
+    "Rust"
+   ]
+  },
+  {
+   "categoria": "Interface",
+   "nomes": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Radix UI",
+    "Zustand"
+   ]
+  },
+  {
+   "categoria": "Recursos",
+   "nomes": [
+    "Tesseract.js (OCR)",
+    "Provedores compatíveis com OpenAI",
+    "Ollama",
+    "SQLite (histórico)"
+   ]
+  }
+ ],
+ "capa": {
+  "src": "/images/acervo/debugra/03-analise-480.webp",
+  "largura": 480,
+  "altura": 760,
+  "legenda": "Diagnóstico de um erro",
+  "tipo": "celular"
+ },
+ "galeria": [
+  {
+   "src": "/images/acervo/debugra/01-compacto-480.webp",
+   "largura": 480,
+   "altura": 760,
+   "legenda": "Modo compacto",
+   "tipo": "celular"
+  },
+  {
+   "src": "/images/acervo/debugra/02-erro-colado-480.webp",
+   "largura": 480,
+   "altura": 760,
+   "legenda": "Erro colado",
+   "tipo": "celular"
+  },
+  {
+   "src": "/images/acervo/debugra/03-analise-480.webp",
+   "largura": 480,
+   "altura": 760,
+   "legenda": "Diagnóstico local",
+   "tipo": "celular"
+  },
+  {
+   "src": "/images/acervo/debugra/03-analise-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Diagnóstico em tela grande",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/debugra/04-historico-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Histórico",
+   "tipo": "tela"
+  },
+  {
+   "src": "/images/acervo/debugra/05-configuracoes-1440.webp",
+   "largura": 1440,
+   "altura": 900,
+   "legenda": "Configurações",
+   "tipo": "tela"
+  }
+ ],
+ "fatos": [
+  [
+   "8",
+   "commits"
+  ]
+ ],
+ "observacao": "Capturado só como interface web: sem Rust nesta máquina, o app desktop não foi gerado. O diagnóstico local funcionou; a análise por IA não rodou (sem Ollama nem chave de API)."
+}

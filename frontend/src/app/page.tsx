@@ -1,4 +1,5 @@
 import { About } from "@/components/sections/About";
+import { Acervo } from "@/components/sections/Acervo";
 import { Contact } from "@/components/sections/Contact";
 import { Deliveries } from "@/components/sections/Deliveries";
 import { Hero } from "@/components/sections/Hero";
@@ -13,6 +14,7 @@ export default function HomePage() {
       <Deliveries />
       <About />
       <Stack />
+      <Acervo />
       <Contact />
     </div>
   );

@@ -1,0 +1,8 @@
+{
+ "origem": "Captura real da Etapa 3: o repositório foi executado nesta máquina e a tela capturada no Chromium headless.",
+ "repositorio": "https://github.com/AndreyODev/ev-website",
+ "commit": "42325f8",
+ "arquivo_original": "pesquisa/acervo/capturas/ev-website/01-inicio-390.png",
+ "como_rodou": "Instalado com npm ci, gerado com vite build e servido localmente; capturado no Chromium headless com animações ligadas.",
+ "data": "2026-11-20"
+}

@@ -1,0 +1,8 @@
+{
+ "origem": "Captura real da Etapa 3: o repositório foi executado nesta máquina e a tela capturada no Chromium headless.",
+ "repositorio": "https://github.com/AndreyODev/api-chamados",
+ "commit": "770a80d",
+ "arquivo_original": "pesquisa/acervo/capturas/api-chamados/03-listar-chamados-1440.png",
+ "como_rodou": "Rodado localmente com uvicorn (venv com FastAPI), dados fictícios cadastrados pela própria API; Swagger usado de verdade (Try it out → Execute) no Chromium headless.",
+ "data": "2026-11-20"
+}

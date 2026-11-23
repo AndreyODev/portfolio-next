@@ -7,7 +7,9 @@ related_targets:
   - "frontend/src/components/sections/Deliveries.tsx"
   - "frontend/src/components/sections/About.tsx"
   - "frontend/src/components/sections/Stack.tsx"
-  - "frontend/src/components/sections/Projects.tsx"
+  - "frontend/src/components/sections/Acervo.tsx"
+  - "frontend/src/components/acervo/AcervoInterativo.tsx"
+  - "frontend/src/components/acervo/Ficha.tsx"
   - "frontend/src/components/sections/Contact.tsx"
 ---
 
@@ -15,7 +17,7 @@ related_targets:
 
 Home do portfólio (`frontend/src/app/page.tsx`), rota `/`. Visitor mode: **Persuade**.
 
-Audience: dono de negócio da Região dos Lagos no celular e recrutador no desktop. Action: chamar no WhatsApp (primária); e-mail, LinkedIn e GitHub (secundárias). Proof: sites publicados de `src/data/projects.ts`, com a tela (Entregas), e repositórios do GitHub de `src/data/repositorios.ts`, com o código (Projetos). Nada de números, clientes, depoimentos ou promessas fora dos dados.
+Audience: dono de negócio da Região dos Lagos no celular e recrutador no desktop. Action: chamar no WhatsApp (primária); e-mail, LinkedIn e GitHub (secundárias). Proof: sites publicados de `src/data/projects.ts`, com a tela (Entregas), e o acervo do GitHub de `src/content/acervo/` (Projetos: linha do tempo real com capturas de cada projeto rodado). Nada de números, clientes, depoimentos ou promessas fora dos dados.
 
 ## Direction contract
 
@@ -25,7 +27,7 @@ OWN-WORLD: chão preto (#0c0c0c, faixas vizinhas #161616), branco quente, uma ú
 
 FIDELITY: a referência é `pesquisa/handoff-home/` (imagens em 1920 e 390, HTML conferido, PROMPT.md). Conferir com `pesquisa/handoff-home/verificacao/captura.mjs`; desvios aceitos estão em `pesquisa/redesign/LINGUAGEM.md` ("Implementação").
 
-STORY: em 3 segundos, esse é o Andrey, o DreyODev, dev full stack que faz sites para negócios da Região dos Lagos. Rola, vê os sites no ar com a tela real, conhece quem ele é e as quatro etapas, vê as ferramentas que ele usa (Stack), vê a trajetória no código (Projetos: séries, seleção e cadernos) e chama no WhatsApp na faixa laranja.
+STORY: em 3 segundos, esse é o Andrey, o DreyODev, dev full stack que faz sites para negócios da Região dos Lagos. Rola, vê os sites no ar com a tela real, conhece quem ele é e as quatro etapas, vê as ferramentas que ele usa (Stack), vê a trajetória real no Acervo (linha do tempo desde 2024, capturas, séries, grupos, cadernos e o modal de cada projeto) e chama no WhatsApp na faixa laranja.
 
 FIRST VIEWPORT: cabeçalho transparente (assinatura, Entregas/Sobre/Stack/Projetos/Contato, pílula WHATSAPP). Rótulo ANDREY OLIVEIRA com fios; DREYODEV de borda a borda; foto de trabalho à direita com a cabeça na frente do nome; "full stack" em Allura laranja sobre o nome; apoio em caixa alta com "Região dos Lagos" em laranja; botão laranja e o círculo "Ver as entregas". No celular: nome em 74px, foto logo abaixo com a cabeça cobrindo "RE", apoio e botão em largura total, sem caligrafia.
 

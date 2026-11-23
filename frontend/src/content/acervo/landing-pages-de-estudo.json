@@ -57,7 +57,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+    "src": "/images/acervo/landing-pages-de-estudo/food-delivery/01-inicio-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Início",
@@ -65,14 +65,14 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+     "src": "/images/acervo/landing-pages-de-estudo/food-delivery/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-390.webp",
+     "src": "/images/acervo/landing-pages-de-estudo/food-delivery/01-inicio-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",
@@ -116,7 +116,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+    "src": "/images/acervo/landing-pages-de-estudo/ridex/01-inicio-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Início",
@@ -124,14 +124,14 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+     "src": "/images/acervo/landing-pages-de-estudo/ridex/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-390.webp",
+     "src": "/images/acervo/landing-pages-de-estudo/ridex/01-inicio-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",
@@ -170,7 +170,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+    "src": "/images/acervo/landing-pages-de-estudo/projeto-chale-hotel/01-inicio-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Início",
@@ -178,14 +178,14 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-1440.webp",
+     "src": "/images/acervo/landing-pages-de-estudo/projeto-chale-hotel/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/landing-pages-de-estudo/01-inicio-390.webp",
+     "src": "/images/acervo/landing-pages-de-estudo/projeto-chale-hotel/01-inicio-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",

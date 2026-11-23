@@ -58,7 +58,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/apps-em-javascript/02-com-tarefas-1440.webp",
+    "src": "/images/acervo/apps-em-javascript/projeto-lista-tarefas/02-com-tarefas-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Com tarefas",
@@ -66,21 +66,21 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/apps-em-javascript/02-com-tarefas-1440.webp",
+     "src": "/images/acervo/apps-em-javascript/projeto-lista-tarefas/02-com-tarefas-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Com tarefas",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/apps-em-javascript/01-inicio-1440.webp",
+     "src": "/images/acervo/apps-em-javascript/projeto-lista-tarefas/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Vazia",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/apps-em-javascript/02-com-tarefas-390.webp",
+     "src": "/images/acervo/apps-em-javascript/projeto-lista-tarefas/02-com-tarefas-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",
@@ -124,7 +124,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/apps-em-javascript/02-resultado-1440.webp",
+    "src": "/images/acervo/apps-em-javascript/alcool-gasolina/02-resultado-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Resultado",
@@ -132,14 +132,14 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/apps-em-javascript/02-resultado-1440.webp",
+     "src": "/images/acervo/apps-em-javascript/alcool-gasolina/02-resultado-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Resultado",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/apps-em-javascript/01-inicio-1440.webp",
+     "src": "/images/acervo/apps-em-javascript/alcool-gasolina/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Formulário",
@@ -183,7 +183,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/apps-em-javascript/02-frase-gerada-1440.webp",
+    "src": "/images/acervo/apps-em-javascript/frases-motivacionais/02-frase-gerada-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Frase gerada",
@@ -191,14 +191,14 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/apps-em-javascript/02-frase-gerada-1440.webp",
+     "src": "/images/acervo/apps-em-javascript/frases-motivacionais/02-frase-gerada-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Frase gerada",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/apps-em-javascript/01-inicio-1440.webp",
+     "src": "/images/acervo/apps-em-javascript/frases-motivacionais/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
@@ -242,7 +242,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/apps-em-javascript/02-lista-carregada-1440.webp",
+    "src": "/images/acervo/apps-em-javascript/lista-nomes/02-lista-carregada-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Lista carregada",
@@ -250,14 +250,14 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/apps-em-javascript/02-lista-carregada-1440.webp",
+     "src": "/images/acervo/apps-em-javascript/lista-nomes/02-lista-carregada-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Lista carregada",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/apps-em-javascript/01-inicio-1440.webp",
+     "src": "/images/acervo/apps-em-javascript/lista-nomes/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",

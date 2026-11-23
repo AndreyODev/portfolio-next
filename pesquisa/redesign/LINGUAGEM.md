@@ -59,7 +59,7 @@ A home foi implementada a partir de `pesquisa/handoff-home/`. Em 1920 cada seç�
 - **Mínimos de leitura:** abaixo de 1920 as medidas escalam junto, mas texto e botões têm piso (ex.: apoio do hero ≥ 12px, texto ≥ 17px), o que muda quebras de linha só em telas pequenas (1024px).
 - **Allura** só é carregada na home (`src/lib/fonts.ts`), para a 404 não pré-carregar uma fonte que não usa.
 
-## Projetos: "Código em evolução" (2026-11-20)
+## Projetos: "Código em evolução" (2026-11-20, substituída pelo Acervo)
 
 Pedido do Andrey: mostrar os repositórios do GitHub que não estão no ar (faculdade, estudos, projetos pessoais) sem parecer trabalho inferior e sem mexer nas Entregas. Proposta aprovada com a maquete `pesquisa/redesign/maquetes/05-projetos.html`.
 
@@ -71,3 +71,14 @@ Pedido do Andrey: mostrar os repositórios do GitHub que não estão no ar (facu
 - **DropaAI** saiu das Entregas (não está publicado; o README diz "estrutura inicial") e entrou na seleção dos Projetos com o status "Em construção". As Entregas ficaram só com sites no ar; a faixa tipográfica continua no código.
 - **Implementação:** a caligrafia se posiciona pelo título (`position: relative` no `h2`), como na maquete. Nome longo na seleção quebra e o fio-guia some (`minmax(0, 1fr)`), para não sobrar um tracinho.
 - **`overflow: clip` na seção:** com `overflow: hidden`, a seção vira contêiner de rolagem e as animações `view()` medem a seção, que não rola, e ficam paradas. Conferido no Chromium: com `hidden` a linha do tempo fica fixa (ex.: 72,99%) em qualquer rolagem; com `clip` ela acompanha a página. Entregas, Sobre e Stack usavam `hidden` e as entradas delas nunca tocaram; passaram para `clip` no mesmo dia. As capturas com movimento reduzido ficaram idênticas pixel a pixel (1920, 1440 e 390) e, com movimento, as linhas sobem e o retrato se revela conforme a rolagem.
+
+## Acervo (2026-11-23)
+
+O Andrey recusou o "Código em evolução" ("sem vida, convencional, não desperta curiosidade") e pediu uma vitrine com capturas reais, modal e filtros, feita em etapas: inventário dos 65 repositórios, aprovação (51 aprovados pelo critério "tem código escrito por ele"), execução de cada projeto com 177 capturas reais (`pesquisa/acervo/`, fora do git) e só então o visual. Maquete aprovada: `pesquisa/redesign/maquetes/06-acervo.html`.
+
+- **Ideia:** "Acervo, desde 2024". A trajetória real pela data do primeiro commit (a data de criação do repositório não serve; a do primeiro commit, sim). Anos vazados fixos na lateral, mosaico de capturas em formatos diferentes, botão "Do começo" para ler a evolução desde o primeiro site.
+- **Variedade sem grade:** formatos destaque, média, compacta e retrato; as linhas se montam sozinhas para preencher 12 colunas. Um projeto sozinho na linha fica com imagem e texto lado a lado. Séries (versões ligadas pela linha laranja) e grupos (pilha de capturas) evitam a repetição com muitos projetos.
+- **Curiosidade:** no hover, a captura de página inteira desce até o fim, como quem rola o site; a pilha dos grupos se abre. O modal é uma pequena página do projeto, com galeria e ficha.
+- **Só fatos:** a ficha mostra apenas o que vem do README, do código ou da execução; bloco sem dado não aparece. "Aprendizados" fica vazio até o Andrey escrever (Etapa 5). As capturas que não puderam mostrar o sistema inteiro dizem isso em "Sobre as capturas".
+- **Dados:** um JSON por projeto em `frontend/src/content/acervo/`, lido no build com `readFileSync` no escopo do módulo (Cache Components inclui isso na parte estática). Imagens WebP em `frontend/public/images/acervo/<slug>/` (itens de série e grupo em subpastas por repositório, para os nomes não colidirem), cada uma com `.webp.json` de procedência.
+- **Pendentes (decisões do Andrey):** projetos com MongoDB (o download do MongoDB foi barrado pelo controle de permissões), telas internas do Ipitanga Justifica e do Ipitanga Books, rifa solidária, NextCent, selfie nos portfólios v1 e v2.

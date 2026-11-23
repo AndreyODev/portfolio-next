@@ -61,7 +61,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/chamados/03-listar-chamados-1440.webp",
+    "src": "/images/acervo/chamados/api-chamados/03-listar-chamados-1440.webp",
     "largura": 1416,
     "altura": 1361,
     "legenda": "Chamados listados",
@@ -69,35 +69,35 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/chamados/01-swagger-1440.webp",
+     "src": "/images/acervo/chamados/api-chamados/01-swagger-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Endpoints",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/02-criar-chamado-1440.webp",
+     "src": "/images/acervo/chamados/api-chamados/02-criar-chamado-1440.webp",
      "largura": 1416,
      "altura": 1963,
      "legenda": "Chamado criado (201)",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/03-listar-chamados-1440.webp",
+     "src": "/images/acervo/chamados/api-chamados/03-listar-chamados-1440.webp",
      "largura": 1416,
      "altura": 1361,
      "legenda": "Listagem",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/04-filtrar-por-status-1440.webp",
+     "src": "/images/acervo/chamados/api-chamados/04-filtrar-por-status-1440.webp",
      "largura": 1416,
      "altura": 1808,
      "legenda": "Filtro por status",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/05-chamado-inexistente-1440.webp",
+     "src": "/images/acervo/chamados/api-chamados/05-chamado-inexistente-1440.webp",
      "largura": 1416,
      "altura": 1564,
      "legenda": "Chamado inexistente (404)",
@@ -170,7 +170,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/chamados/02-chamado-enviado-1440.webp",
+    "src": "/images/acervo/chamados/formulario-fastapi-pydantic-sqlite/02-chamado-enviado-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Chamado enviado",
@@ -178,35 +178,35 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/chamados/01-formulario-1440.webp",
+     "src": "/images/acervo/chamados/formulario-fastapi-pydantic-sqlite/01-formulario-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Formulário",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/02-chamado-enviado-1440.webp",
+     "src": "/images/acervo/chamados/formulario-fastapi-pydantic-sqlite/02-chamado-enviado-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Chamado enviado e salvo",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/03-swagger-1440.webp",
+     "src": "/images/acervo/chamados/formulario-fastapi-pydantic-sqlite/03-swagger-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Endpoints",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/04-listar-chamados-1440.webp",
+     "src": "/images/acervo/chamados/formulario-fastapi-pydantic-sqlite/04-listar-chamados-1440.webp",
      "largura": 1416,
      "altura": 1521,
      "legenda": "Chamados no banco",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/01-formulario-390.webp",
+     "src": "/images/acervo/chamados/formulario-fastapi-pydantic-sqlite/01-formulario-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",
@@ -259,7 +259,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/chamados/03-listar-chamados-1440.webp",
+    "src": "/images/acervo/chamados/projeto-chamados/03-listar-chamados-1440.webp",
     "largura": 1416,
     "altura": 1549,
     "legenda": "Chamados no PostgreSQL",
@@ -267,35 +267,35 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/chamados/01-swagger-1440.webp",
+     "src": "/images/acervo/chamados/projeto-chamados/01-swagger-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Endpoints",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/02-registrar-chamado-1440.webp",
+     "src": "/images/acervo/chamados/projeto-chamados/02-registrar-chamado-1440.webp",
      "largura": 1416,
      "altura": 2029,
      "legenda": "Chamado registrado (201)",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/03-listar-chamados-1440.webp",
+     "src": "/images/acervo/chamados/projeto-chamados/03-listar-chamados-1440.webp",
      "largura": 1416,
      "altura": 1549,
      "legenda": "Listagem",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/04-prioridade-invalida-1440.webp",
+     "src": "/images/acervo/chamados/projeto-chamados/04-prioridade-invalida-1440.webp",
      "largura": 1416,
      "altura": 2061,
      "legenda": "Prioridade inválida (400)",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/chamados/05-chamado-inexistente-1440.webp",
+     "src": "/images/acervo/chamados/projeto-chamados/05-chamado-inexistente-1440.webp",
      "largura": 1416,
      "altura": 1682,
      "legenda": "Chamado inexistente (404)",

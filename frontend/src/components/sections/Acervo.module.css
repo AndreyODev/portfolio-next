@@ -392,6 +392,17 @@
     border-color 300ms var(--ease-saida);
 }
 
+.abrir svg,
+.caderno a svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
+.abrir {
+  white-space: nowrap;
+}
+
 .abrir::after {
   content: "";
   position: absolute;

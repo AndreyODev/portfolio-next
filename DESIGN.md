@@ -135,7 +135,7 @@ Preto como chão, branco quente para ler e o laranja como única voz.
 ### Hierarchy
 - **Display** (400, `372px` no quadro = 19.4vw, line-height 0.8, -0.012em): só o DREYODEV do hero (74px no celular de 390).
 - **Headline** (400, 230 / 210 / 150px, line-height 0.86, -0.01em): "Sites", "Código", "Próxima fase:", "Quem é o". No celular, 18–22cqw.
-- **Title** (400, 104px / 0.9): nome do projeto e nome da série (Projetos). Faixa sem tela: 150px vazado (`-webkit-text-stroke: 1.5px` branco a 55%). Na seleção dos Projetos, 72px; nome da versão, 52px.
+- **Title** (400, 104px / 0.9): nome do projeto nas Entregas. Faixa sem tela: 150px vazado (`-webkit-text-stroke: 1.5px` branco a 55%). No Acervo, nome do card 52px (68px quando o projeto ocupa a linha sozinho) e título do modal 76px.
 - **Script** (Allura, 196 / 168 / 150 / 128px, -4°): "full stack", "o seu site.", "no ar", "em evolução", "DreyODev".
 - **Body** (Jost 300, 24px / 1.6, apoio): intros, resumos, bio. Etapas em 19px / 1.5.
 - **Label** (Jost 400, 15–17px, 0.28–0.62em, caixa alta): rótulos com fios, meta "LANDING PAGE · NOV 2026", links com seta. O apoio do hero é Jost 400 21px / 1.62, 0.3em.
@@ -153,7 +153,7 @@ Preto como chão, branco quente para ler e o laranja como única voz.
 - **Entregas:** cabeçalho de 470px; linhas de 600px com tela 960×600 e texto de 560px a 100px dela, alternando lados pela ordem; 80px entre linhas; a faixa tipográfica tem coluna de nome de 900px.
 - **Sobre:** retrato em arco 640×900 + coluna de 800px a 160px dele; etapas em grade 2×2.
 - **Stack** (sem maquete; composição própria em 2026-11-20): cabeçalho de 400px (título Gilda 150px, caligrafia 128px, intro de 440px a 1160px da margem); uma linha por área entre fios, com coluna de 460px para a área (rótulo + frase) e os nomes em Gilda 88px na coluna restante. Celular: título 14cqw, nomes 10cqw.
-- **Projetos** (maquete em `pesquisa/redesign/maquetes/05-projetos.html`, aprovada em 2026-11-20): fundo preto-2 entre a Stack e o Contato. Cabeçalho de 470px como o das Entregas ("Código" 230px, "em evolução" 150px a 440/168px do título, intro de 540px a 1060px). Série: nome (coluna de 900px) e resumo à direita; versões em colunas iguais com 80px entre elas (até 4 por linha), a linha laranja 52px acima. Seleção: número (120px) | nome — fio-guia — tipo (coluna de 520px), e embaixo resumo (até 760px) | tecnologias e links. Cadernos: 460px | nomes | "Todos os repositórios". Celular: a linha da série fica vertical à esquerda e o fio-guia some.
+- **Acervo / Projetos** (maquete `pesquisa/redesign/maquetes/06-acervo.html`, aprovada em 2026-11-23): fundo preto-2 entre a Stack e o Contato. Cabeçalho com "Acervo" (Gilda 250px), "desde 2024" (Allura 120px) e a coluna de 540px com a intro e os números (projetos, telas reais, período). Barra de filtros fixa no topo (no desktop). Linha do tempo por ano: coluna de 300px com o ano vazado (Gilda 124px, fixo enquanto o ano rola) e o mosaico em 12 colunas. Linhas de até 3 projetos montadas sozinhas: destaque ≥ 7 colunas, média ≥ 5, compacta ≥ 4, retrato ≥ 3, e a sobra vai para o maior; um projeto sozinho na linha fica com imagem (7) e texto (5) lado a lado; série ocupa a linha inteira. Celular: tudo em uma coluna, filtros roláveis na horizontal e a linha da série na vertical.
 - **Contato:** faixa de 1060px; chamada e botão à esquerda (620px), canais à direita (580px).
 - **Celular:** tudo empilha; tela em largura total antes do texto; etapas em 1 coluna; rodapé em 2 linhas. Nenhuma página tem rolagem horizontal (`body { overflow-x: clip }`).
 
@@ -194,21 +194,25 @@ Fios em cima e embaixo, nome em Gilda 150px vazado (o "p" atravessa o fio), meta
 ### Linhas da stack
 Uma linha por área (Front-end, Back-end, Banco de dados, Infra e versionamento, Design e organização), dados em `src/data/stack.ts`. À esquerda, o nome da área (Jost 500 16px, 0.28em) e uma frase em linguagem simples para quem não é da área; à direita, os nomes das tecnologias em Gilda 88px, separados por uma barra em branco a 30% (oculta para leitores de tela). Sem logos, barras de habilidade, níveis ou anos: o nome é o visual e a lista só tem fatos.
 
-### Série (Projetos)
-O mesmo projeto refeito em versões, dados em `src/data/repositorios.ts`. Meta "SÉRIE · 3 VERSÕES", nome em Gilda 104px e resumo; as versões ficam ligadas por uma linha laranja de 1.5px com um ponto de 13px em cada versão. A última versão ganha um anel (é onde a série está hoje) e a linha continua depois dela, esmaecendo até a borda: a série segue. Cada versão: número laranja, nome em Gilda 52px, o que mudou, tecnologias e "Ver o código".
+### Card do Acervo
+Captura real com borda de 1px fio (16:10; retrato 390:700 para apps de celular), meta com o mês em laranja e o tipo, nome em Gilda, resumo, tecnologias em caixa alta separadas por barra, selos (pílulas de 26px; série e grupo em laranja) e o botão "Visualizar projeto", que cobre o card inteiro (um alvo só). Hover/foco: moldura laranja de 2px; zoom de 1.03 na captura ou, se houver página inteira (`rolagem`), a captura desce até o fim em 7s. Dados em `src/content/acervo/<slug>.json`.
 
-### Linha da seleção (Projetos)
-Sumário editorial: número em Jost, nome em Gilda 72px, um fio-guia até o tipo do projeto (como num índice de revista), resumo, tecnologias em caixa alta separadas por barra, status "EM CONSTRUÇÃO" quando for o caso e os links ("Ver a demonstração" só se existir `demoUrl`). Hover/foco: o fio-guia e o número ficam laranja. Nome longo quebra e o fio-guia some. Os projetos além de `selecaoVisiveis` ficam num `<details>` "Ver mais N projetos" (círculo com + que vira ×).
+### Série e grupo (Acervo)
+Série: as versões lado a lado, ligadas pela linha laranja (a última com anel), cada uma abre o modal já nela. Grupo: pilha de três capturas giradas que se abre no hover, com a contagem num círculo laranja. No modal, abas trocam a versão ou o item.
 
-### Cadernos de estudo
-Índice curto dos repositórios de exercícios e anotações (links em caixa alta com o fio embaixo) e o link "Todos os repositórios". O resto do GitHub não aparece no site.
+### Caderno de estudo
+Marca na linha do tempo: círculo laranja vazado, nome em Gilda, mês em laranja, o que tem no caderno e o link para o GitHub. Sem card.
+
+### Modal "Visualizar projeto"
+`<dialog>` em tela cheia (preto). Galeria à esquerda (fixa no desktop): captura grande, setas, teclado ←/→, miniaturas, deslizar no celular e clique para ampliar. Ficha à direita: meta, título, abas (série/grupo), links ("Abrir o site", "Ver o código" ou "Código privado"), resumo e blocos com rótulo laranja e fio (objetivo, funcionalidades, arquitetura com estados, banco, tecnologias por categoria, linguagens do GitHub em barra, como foi feito, desafios, aprendizados, sobre as capturas). Bloco sem dado não aparece. O endereço guarda o projeto aberto (`?projeto=slug&versao=sub`) e o voltar do navegador fecha.
 
 ### Navigation
 Cabeçalho transparente sobre o hero (84px): assinatura "dev full stack" (Gilda itálico 15px laranja) sobre "Andrey Oliveira" (Gilda 24px), links Jost 16px (Entregas, Sobre, Stack, Projetos, Contato) e a pílula do WhatsApp. No celular (64px): assinatura e botão de 3 traços que abre uma sobreposição preta em tela cheia (links em Gilda, botão laranja), com `aria-expanded`/`aria-controls`, foco preso, Esc fecha e o foco volta ao botão.
 
 ### Motion
 - Hero, uma vez por visita (`sessionStorage` + `html[data-visto]`): letras do nome sobem uma a uma (60ms de intervalo, 900ms, expo.out), a caligrafia se escreve com `clip-path`, o apoio e o botão sobem, o círculo aparece por último (~1,5s).
-- Entregas, Stack e Projetos: cada linha sobe 24px ao entrar na tela; Sobre: o retrato se revela de baixo para cima. Nos Projetos, a linha de cada série se desenha da primeira versão para a última enquanto a página rola (linha do tempo nomeada `--linha-serie`, da lista). Todos com `animation-timeline: view()`; sem suporte, aparecem prontos.
+- Entregas e Stack: cada linha sobe 24px ao entrar na tela; Acervo: cada card e caderno sobe 28px; Sobre: o retrato se revela de baixo para cima. Todos com `animation-timeline: view()`; sem suporte, aparecem prontos.
+- Acervo: no hover, a moldura fica laranja e a captura de página inteira desce em 7s; a pilha dos grupos se abre (600ms). Com movimento reduzido, nada se move.
 - Toda seção com essas animações usa `overflow: clip`, não `hidden`: `hidden` cria um contêiner de rolagem, a `view()` passa a medir a seção (que não rola) e a animação fica parada. Assim estavam Entregas, Sobre e Stack até 2026-11-20.
 - `prefers-reduced-motion`: tudo pronto e parado.
 
@@ -218,7 +222,7 @@ Cabeçalho transparente sobre o hero (84px): assinatura "dev full stack" (Gilda 
 - **Do** manter o laranja #ff7a1a como a única cor e o secundário como branco com opacidade.
 - **Do** usar fotos e telas em cor natural, cada raster com o `.webp.json` de procedência ao lado.
 - **Do** tirar todo texto de `src/config/site.ts` e `src/data/` (inclusive `src/data/home.ts`).
-- **Do** separar as provas: projeto publicado com tela vai para as Entregas (`projects.ts`); repositório que não está no ar vai para os Projetos (`repositorios.ts`), com texto tirado do README e sem datas do GitHub.
+- **Do** separar as provas: projeto publicado com tela vai para as Entregas (`projects.ts`); repositório que não está no ar vai para o Acervo (`src/content/acervo/<slug>.json` + capturas reais em `public/images/acervo/<slug>/`), com texto tirado do README, do código ou da execução, e a data do primeiro commit.
 - **Do** manter as duas camadas da foto do hero com as mesmas medidas e o mesmo `sizes`.
 - **Do** conferir mudanças visuais com `pesquisa/handoff-home/verificacao/captura.mjs` contra `referencia-visual/`.
 

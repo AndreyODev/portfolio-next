@@ -48,7 +48,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "src": "/images/acervo/primeiros-sites/projeto-html/01-inicio-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Início",
@@ -56,28 +56,28 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-html/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/02-quem-somos-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-html/02-quem-somos-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Quem somos",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/03-contato-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-html/03-contato-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Contato",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-html/01-inicio-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",
@@ -116,7 +116,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "src": "/images/acervo/primeiros-sites/projeto-annabella/01-inicio-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Início",
@@ -124,28 +124,28 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-annabella/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/02-biografia-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-annabella/02-biografia-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Biografia",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/03-campanhas-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-annabella/03-campanhas-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Campanhas",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/04-contato-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-annabella/04-contato-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Contato",
@@ -184,7 +184,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "src": "/images/acervo/primeiros-sites/projeto-tecblog/01-inicio-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Início",
@@ -192,14 +192,14 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-tecblog/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-tecblog/01-inicio-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",
@@ -238,7 +238,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "src": "/images/acervo/primeiros-sites/projeto-site-noticias-cidade/01-inicio-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Início",
@@ -246,21 +246,21 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-site-noticias-cidade/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/03-fotos-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-site-noticias-cidade/03-fotos-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Fotos",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-site-noticias-cidade/01-inicio-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",
@@ -299,7 +299,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "src": "/images/acervo/primeiros-sites/projeto-medium/01-inicio-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Início",
@@ -307,14 +307,14 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-medium/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-medium/01-inicio-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",
@@ -353,7 +353,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "src": "/images/acervo/primeiros-sites/projeto-zoom/01-inicio-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Início",
@@ -361,14 +361,14 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-zoom/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-zoom/01-inicio-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",
@@ -407,7 +407,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "src": "/images/acervo/primeiros-sites/projeto-agencia/01-inicio-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Início",
@@ -415,14 +415,14 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-agencia/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-agencia/01-inicio-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",
@@ -461,7 +461,7 @@
     }
    ],
    "capa": {
-    "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+    "src": "/images/acervo/primeiros-sites/projeto-agencia-flexgrid/01-inicio-1440.webp",
     "largura": 1440,
     "altura": 900,
     "legenda": "Início",
@@ -469,14 +469,14 @@
    },
    "galeria": [
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-1440.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-agencia-flexgrid/01-inicio-1440.webp",
      "largura": 1440,
      "altura": 900,
      "legenda": "Início",
      "tipo": "tela"
     },
     {
-     "src": "/images/acervo/primeiros-sites/01-inicio-390.webp",
+     "src": "/images/acervo/primeiros-sites/projeto-agencia-flexgrid/01-inicio-390.webp",
      "largura": 390,
      "altura": 844,
      "legenda": "Celular",
